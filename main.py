@@ -23,7 +23,12 @@ from config import settings
 
 #models.Base.metadata.create_all(bind=engine)
 
+#import ngrok_fastapi
+ 
 app = FastAPI()
+#ngrok_fastapi.attach(app, ngrok_fastapi.Config(
+#    port=8000,
+#))
 
 origins = [
  "*"
